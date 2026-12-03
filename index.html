@@ -293,7 +293,7 @@ if(id)v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?re
 
 // ---- newsletter sign-up ----
 const EBOOK=new URL('e-kitap/Luna-nin-Yolculugu-e-kitap.pdf',location.href).href;
-const TO='6ac85f47f1fc926d7b28872ddc5f763f';   // FormSubmit alias of the Macera Kutusu inbox (keeps the address out of the page)
+const API='https://script.google.com/macros/s/AKfycbx4jNnVIVgKjfmGVuqMByFVKpOPSkm0V-PvsvFw440HKIC1E5W3lsjkVokpOUI37R71/exec';   // Google Apps Script web app: writes the sign-up to the Macera Kutusu sheet and sends the welcome e-mail
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const pop=document.getElementById('pop');
 function openPop(){if(store.get('mk_kayit'))return;pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[name=email]').focus(),50)}
@@ -317,11 +317,8 @@ document.querySelectorAll('form.signup').forEach(f=>f.addEventListener('submit',
   if(!d.onay){msg.className='msg err';msg.textContent='Devam etmek için e-posta iznini işaretleyin.';return}
   btn.disabled=true;msg.className='msg';msg.textContent='Gönderiliyor…';
   try{
-    const r=await fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({Ad:d.ad||'-',email:d.email,Yas:d.yas||'-',Izin:'Evet ('+new Date().toLocaleString('tr-TR')+')',Sayfa:location.origin+location.pathname,
-        _subject:'Macera Kutusu - yeni bulten kaydi',_template:'table',_captcha:'false',
-        _autoresponse:'Merhaba'+(d.ad?' '+d.ad:'')+', Macera Kutusu bültenine hoş geldiniz! Hediyeniz Luna’nın Yolculuğu e-kitabını buradan indirebilirsiniz: '+EBOOK+' Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunlarıyla görüşmek üzere. İyi okumalar, Macera Kutusu'})});
-    const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw 0;
+    const r=await fetch(API,{method:'POST',body:new URLSearchParams({ad:d.ad||'',email:d.email,yas:d.yas||'',onay:'evet',sayfa:location.origin+location.pathname,_honey:d._honey||''})});
+    const j=await r.json().catch(()=>({}));if(!r.ok||!j.ok)throw 0;
     store.set('mk_kayit','1');
     f.innerHTML='<div class="done"><b>Teşekkürler, kaydınız alındı!</b><p>E-kitabınız hazır; indirme bağlantısı e-postanıza da gönderildi.</p><a class="btn main" href="'+EBOOK+'" target="_blank" download>E-kitabı indir</a></div>';
   }catch(err){btn.disabled=false;msg.className='msg err';msg.textContent='Bir sorun oluştu, lütfen biraz sonra tekrar deneyin.'}
