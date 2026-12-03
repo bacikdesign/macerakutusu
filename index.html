@@ -319,7 +319,7 @@ document.querySelectorAll('form.signup').forEach(f=>f.addEventListener('submit',
   try{
     const r=await fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({Ad:d.ad||'-',email:d.email,Yas:d.yas||'-',Izin:'Evet ('+new Date().toLocaleString('tr-TR')+')',Sayfa:location.origin+location.pathname,
-        _subject:'Yeni bülten kaydı'+(d.yas?' ('+d.yas+')':''),_template:'table',_captcha:'false',
+        _subject:'Macera Kutusu - yeni bulten kaydi',_template:'table',_captcha:'false',
         _autoresponse:'Merhaba'+(d.ad?' '+d.ad:'')+', Macera Kutusu bültenine hoş geldiniz! Hediyeniz Luna’nın Yolculuğu e-kitabını buradan indirebilirsiniz: '+EBOOK+' Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunlarıyla görüşmek üzere. İyi okumalar, Macera Kutusu'})});
     const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw 0;
     store.set('mk_kayit','1');
