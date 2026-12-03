@@ -318,10 +318,10 @@ document.querySelectorAll('form.signup').forEach(f=>f.addEventListener('submit',
   btn.disabled=true;msg.className='msg';msg.textContent='Gönderiliyor…';
   try{
     const r=await fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({Ad:d.ad||'-',email:d.email,'Çocuğun yaşı':d.yas||'-','E-posta izni':'Evet ('+new Date().toLocaleString('tr-TR')+')',Sayfa:location.href,
+      body:JSON.stringify({Ad:d.ad||'-',email:d.email,Yas:d.yas||'-',Izin:'Evet ('+new Date().toLocaleString('tr-TR')+')',Sayfa:location.origin+location.pathname,
         _subject:'Yeni bülten kaydı: '+d.email,_template:'table',_captcha:'false',
         _autoresponse:'Merhaba'+(d.ad?' '+d.ad:'')+', Macera Kutusu bültenine hoş geldiniz! Hediyeniz Luna’nın Yolculuğu e-kitabını buradan indirebilirsiniz: '+EBOOK+' Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunlarıyla görüşmek üzere. İyi okumalar, Macera Kutusu'})});
-    if(!r.ok)throw 0;
+    const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw 0;
     store.set('mk_kayit','1');
     f.innerHTML='<div class="done"><b>Teşekkürler, kaydınız alındı!</b><p>E-kitabınız hazır; indirme bağlantısı e-postanıza da gönderildi.</p><a class="btn main" href="'+EBOOK+'" target="_blank" download>E-kitabı indir</a></div>';
   }catch(err){btn.disabled=false;msg.className='msg err';msg.textContent='Bir sorun oluştu, lütfen biraz sonra tekrar deneyin.'}
