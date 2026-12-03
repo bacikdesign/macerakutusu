@@ -7,8 +7,20 @@
 <meta name="description" content="Macera Kutusu: çocuk gelişimini destekleyen resimli kitaplar, hareketli çizgi filmler ve oyunlar. İlk maceramız: Zıpla, Esne, Yürü; Luna’nın Yolculuğu.">
 <meta property="og:title" content="Macera Kutusu">
 <meta property="og:description" content="Her ay yeni bir kitap, yeni bir oyun, yeni bir macera.">
-<meta property="og:image" content="img/paylasim.jpg">
+<meta property="og:image" content="https://bacikdesign.github.io/macerakutusu/img/paylasim.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta property="og:url" content="https://bacikdesign.github.io/macerakutusu/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://bacikdesign.github.io/macerakutusu/">
+<meta name="theme-color" content="#FFF8EA">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"Macera Kutusu","url":"https://bacikdesign.github.io/macerakutusu/","logo":"https://bacikdesign.github.io/macerakutusu/img/logo.png","sameAs":["https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ"]},
+ {"@type":"Book","name":"Zıpla, Esne, Yürü; Luna’nın Yolculuğu","inLanguage":"tr","numberOfPages":48,"typicalAgeRange":"4-6","image":"https://bacikdesign.github.io/macerakutusu/img/e-kitap-kapak.jpg","publisher":{"@type":"Organization","name":"Macera Kutusu"}},
+ {"@type":"VideoObject","name":"Luna’nın Yolculuğu | Çocuklar İçin Hareketli Masal","description":"Luna ve meraklı mirket Fiko’nun macerası; izlerken zıpla, kıvrıl, yan yan yürü!","thumbnailUrl":"https://i.ytimg.com/vi/VtKNKm3L3-U/hqdefault.jpg","uploadDate":"2026-12-03","duration":"PT6M58S","embedUrl":"https://www.youtube-nocookie.com/embed/VtKNKm3L3-U","inLanguage":"tr"}]}
+</script>
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,6 +46,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .brand img{width:44px;height:44px;object-fit:contain}
 nav a{color:var(--brown);text-decoration:none;font-weight:600;font-size:16px;margin-left:24px}
 nav a:hover{color:var(--teal)}
+nav a.navcta{background:var(--coral);color:#fff;padding:8px 16px;border-radius:999px}
+nav a.navcta:hover{color:#fff;background:#C9503B}
+.pop-img img{max-width:200px}
 @media (max-width:760px){nav{display:none}}
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-start;padding:0;background:url(img/kapak.jpg) 62% 70%/cover}
@@ -86,11 +101,47 @@ nav a:hover{color:var(--teal)}
 .areas b{display:block}
 .areas span{font-size:16px;color:var(--brown2)}
 .color{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
-/* cta */
-.cta{background:var(--teal);color:#fff;text-align:center}
+/* newsletter */
+.cta{background:var(--teal);color:#fff}
 .cta h2{color:#fff}
-.cta p{max-width:620px;margin:0 auto 26px;opacity:.92}
-.cta .btn.main{background:var(--sun);color:var(--brown);box-shadow:none}
+.cta p{opacity:.94}
+.cta a{color:#FFE6A8}
+.bulten{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+.ekitap{border-radius:10px;box-shadow:0 20px 40px rgba(0,0,0,.3);transform:rotate(-3deg)}
+@media (max-width:820px){.bulten{grid-template-columns:1fr}.ekitap{max-width:220px;margin:0 auto}}
+.signup input[type=text],.signup input[type=email],.signup select{font:inherit;font-size:16px;padding:13px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--brown);width:100%;min-width:0}
+.signup .row{display:flex;gap:10px;margin-bottom:10px}
+.signup .row>*{flex:1}
+@media (max-width:560px){.signup .row{flex-direction:column}}
+.signup .ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin:6px 0 10px}
+.signup .ok input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--coral)}
+.signup button{border:0;cursor:pointer;font-family:inherit}
+.signup button:disabled{opacity:.6}
+.cta .signup button{background:var(--sun);color:var(--brown);box-shadow:none}
+.hp{position:absolute;left:-9999px}
+.msg{font-size:15px;min-height:1.4em;margin-top:6px}
+.msg.err{color:#FFD3C2;font-weight:600}
+.pop .msg.err{color:#B3402C}
+.done b{font-size:20px}
+.done p{margin:.3em 0 14px}
+.cta .yt{font-size:15px;margin-top:14px}
+/* pop-up */
+.pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px}
+.pop[hidden]{display:none}
+.pop-bg{position:absolute;inset:0;background:rgba(40,22,12,.55);backdrop-filter:blur(3px)}
+.pop-box{position:relative;background:var(--cream);border-radius:26px;max-width:760px;width:100%;display:grid;grid-template-columns:260px 1fr;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);max-height:calc(100vh - 32px);overflow-y:auto;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.pop-img{background:var(--sand);display:grid;place-items:center;padding:26px;position:relative}
+.pop-img img{border-radius:8px;box-shadow:0 14px 30px rgba(74,42,26,.3);transform:rotate(-3deg)}
+.pop-img span{position:absolute;top:16px;left:16px;background:var(--coral);color:#fff;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px}
+.pop-body{padding:30px 28px 22px}
+.pop-body h2{font-size:28px}
+.pop-body p{font-size:16px;color:var(--brown2);margin:0 0 14px}
+.pop-body .signup>*{margin-bottom:9px}
+.pop-body .signup .btn{width:100%}
+.pop-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.85);font-size:26px;line-height:1;color:var(--brown);cursor:pointer;z-index:2}
+.pop-no{background:none;border:0;color:var(--brown2);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;display:block;margin:2px auto 0}
+@media (max-width:640px){.pop-box{grid-template-columns:1fr}.pop-img{padding:18px}.pop-img img{max-width:130px}.pop-body{padding:20px 20px 16px}.pop-body h2{font-size:23px}}
 footer{padding:34px 0;font-size:15px;color:var(--brown2)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 </style>
@@ -100,7 +151,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <header>
  <div class="wrap">
   <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
-  <nav><a href="#kutu">Kutuda neler var?</a><a href="#luna">İlk macera</a><a href="#yas">Yaş grupları</a><a href="#ebeveyn">Ebeveynler için</a></nav>
+  <nav><a href="#kutu">Kutuda neler var?</a><a href="#luna">İlk macera</a><a href="#yas">Yaş grupları</a><a href="#ebeveyn">Ebeveynler için</a><a href="#bulten" class="navcta" data-hediye>Ücretsiz e-kitap</a></nav>
  </div>
 </header>
 
@@ -109,7 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="eyebrow">Oku · Oyna · Hareket et</div>
   <h1>Her ay yeni bir kitap, yeni bir oyun, yeni bir macera</h1>
   <p>Macera Kutusu; resimli kitapları, çizgi filmleri ve hareket oyunlarını bir araya getirir. Çocuklar hikâyeyi dinler, sonra kalkıp kahramanla birlikte zıplar, esner, yürür.</p>
-  <div class="btns"><a class="btn main" href="#luna">Luna’nın filmini izle</a><a class="btn alt" href="#kutu">Kutuyu keşfet</a></div>
+  <div class="btns"><a class="btn main" href="#luna">Luna’nın filmini izle</a><a class="btn alt" href="#bulten" data-hediye>🎁 Ücretsiz e-kitap</a></div>
  </div>
 </section>
 
@@ -184,25 +235,97 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
  </div>
 </section>
 
-<section class="cta" id="haber">
- <div class="wrap">
-  <h2>Macera Kutusu çok yakında kapınızda</h2>
-  <p>Aylık kutularımız hazırlanıyor. Yeni hikâyelerden ve kutunun çıkışından ilk siz haberdar olmak için YouTube kanalımıza abone olun.</p>
-  <a class="btn main" id="yt" href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ?sub_confirmation=1" target="_blank" rel="noopener">YouTube kanalımız</a>
+<section class="cta" id="bulten">
+ <div class="wrap bulten">
+  <img class="ekitap" src="img/e-kitap-kapak.jpg" alt="Luna’nın Yolculuğu e-kitap kapağı" loading="lazy">
+  <div>
+   <div class="eyebrow" style="color:#FFE6A8">Ücretsiz aylık bülten</div>
+   <h2>Bültene katılın, ilk kitabımız hediye!</h2>
+   <p>Kaydolduğunuzda <b>Luna’nın Yolculuğu</b> e-kitabı hemen sizin olur. Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunları ücretsiz olarak e-postanıza gelir.</p>
+   <form class="signup" novalidate>
+    <div class="row"><input name="ad" type="text" placeholder="Adınız" autocomplete="given-name" aria-label="Adınız">
+     <input name="email" type="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz"></div>
+    <div class="row"><select name="yas" aria-label="Çocuğunuzun yaşı"><option value="">Çocuğunuzun yaşı</option><option>2–4 yaş</option><option>4–6 yaş</option><option>6–8 yaş</option><option>Birden fazla çocuk</option></select>
+     <button type="submit" class="btn main">E-kitabı gönder</button></div>
+    <label class="ok"><input type="checkbox" name="onay" required> <span>Macera Kutusu bülteni ve duyurularının e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <div class="msg" role="status"></div>
+   </form>
+   <p class="yt">Yeni videolar için <a id="yt" href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ?sub_confirmation=1" target="_blank" rel="noopener">YouTube kanalımıza</a> da abone olabilirsiniz.</p>
+  </div>
  </div>
 </section>
 
 <footer>
  <div class="wrap">
   <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
-  <div>© 2026 Macera Kutusu · Tüm hakları saklıdır.</div>
+  <div><a href="gizlilik.html">Gizlilik ve KVKK</a> · <a href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ" target="_blank" rel="noopener">YouTube</a> · © 2026 Macera Kutusu</div>
  </div>
 </footer>
+
+<!-- signup pop-up: opens once after a while, or from any [data-hediye] button -->
+<div class="pop" id="pop" hidden>
+ <div class="pop-bg" data-kapat></div>
+ <div class="pop-box" role="dialog" aria-modal="true" aria-labelledby="pop-baslik">
+  <button class="pop-x" data-kapat aria-label="Kapat">×</button>
+  <div class="pop-img"><img src="img/e-kitap-kapak.jpg" alt=""><span>Hediye</span></div>
+  <div class="pop-body">
+   <h2 id="pop-baslik">Luna’nın Yolculuğu e-kitabı hediye!</h2>
+   <p>Ücretsiz aylık bültenimize katılın; ilk kitabımızın dijital versiyonu hemen sizin olsun. Her ay yeni kitaplardan bölümler, boyama sayfaları ve hareket oyunları da e-postanıza gelsin.</p>
+   <form class="signup" novalidate>
+    <input name="ad" type="text" placeholder="Adınız" autocomplete="given-name" aria-label="Adınız">
+    <input name="email" type="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz">
+    <select name="yas" aria-label="Çocuğunuzun yaşı"><option value="">Çocuğunuzun yaşı</option><option>2–4 yaş</option><option>4–6 yaş</option><option>6–8 yaş</option><option>Birden fazla çocuk</option></select>
+    <label class="ok"><input type="checkbox" name="onay" required> <span>Bülten ve duyuruların e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <button type="submit" class="btn main">Ücretsiz e-kitabı gönder</button>
+    <div class="msg" role="status"></div>
+   </form>
+   <button class="pop-no" data-kapat>Şimdi değil</button>
+  </div>
+ </div>
+</div>
 
 <script>
 // Fill in the YouTube video id on #video (data-youtube) to replace the placeholder with the player.
 const v=document.getElementById('video'),id=v.dataset.youtube;
 if(id)v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" title="Luna’nın Yolculuğu" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>';
+
+// ---- newsletter sign-up ----
+const EBOOK=new URL('e-kitap/Luna-nin-Yolculugu-e-kitap.pdf',location.href).href;
+const TO=['lunamacerakutusu','gmail.com'].join('@');   // FormSubmit forwards each sign-up to this inbox
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const pop=document.getElementById('pop');
+function openPop(){if(store.get('mk_kayit'))return;pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[name=email]').focus(),50)}
+function closePop(){pop.hidden=true;document.body.style.overflow='';store.set('mk_pop',Date.now())}
+pop.querySelectorAll('[data-kapat]').forEach(b=>b.addEventListener('click',closePop));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)closePop()});
+document.querySelectorAll('[data-hediye]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();if(store.get('mk_kayit'))location.hash='bulten';else{pop.hidden=false;document.body.style.overflow='hidden'}}));
+// show automatically once a week at most: after 15 s, or when the visitor has scrolled half the page
+// ?hediye in the link (e.g. from the YouTube description) opens the pop-up straight away
+if(new URLSearchParams(location.search).has('hediye')){pop.hidden=false;document.body.style.overflow='hidden'}
+const last=+store.get('mk_pop')||0, due=!store.get('mk_kayit')&&Date.now()-last>7*864e5;
+if(due){let shown=false;const show=()=>{if(shown)return;shown=true;openPop()};
+  setTimeout(show,15000);
+  addEventListener('scroll',function s(){if(scrollY>(document.body.scrollHeight-innerHeight)*.5){removeEventListener('scroll',s);show()}},{passive:true})}
+
+document.querySelectorAll('form.signup').forEach(f=>f.addEventListener('submit',async e=>{
+  e.preventDefault();const msg=f.querySelector('.msg'),btn=f.querySelector('button[type=submit]');
+  const d=Object.fromEntries(new FormData(f));
+  if(d._honey)return;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email||'')){msg.className='msg err';msg.textContent='Lütfen geçerli bir e-posta adresi yazın.';return}
+  if(!d.onay){msg.className='msg err';msg.textContent='Devam etmek için e-posta iznini işaretleyin.';return}
+  btn.disabled=true;msg.className='msg';msg.textContent='Gönderiliyor…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({Ad:d.ad||'-',email:d.email,'Çocuğun yaşı':d.yas||'-','E-posta izni':'Evet ('+new Date().toLocaleString('tr-TR')+')',Sayfa:location.href,
+        _subject:'Yeni bülten kaydı: '+d.email,_template:'table',_captcha:'false',
+        _autoresponse:'Merhaba'+(d.ad?' '+d.ad:'')+', Macera Kutusu bültenine hoş geldiniz! Hediyeniz Luna’nın Yolculuğu e-kitabını buradan indirebilirsiniz: '+EBOOK+' Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunlarıyla görüşmek üzere. İyi okumalar, Macera Kutusu'})});
+    if(!r.ok)throw 0;
+    store.set('mk_kayit','1');
+    f.innerHTML='<div class="done"><b>Teşekkürler, kaydınız alındı!</b><p>E-kitabınız hazır; indirme bağlantısı e-postanıza da gönderildi.</p><a class="btn main" href="'+EBOOK+'" target="_blank" download>E-kitabı indir</a></div>';
+  }catch(err){btn.disabled=false;msg.className='msg err';msg.textContent='Bir sorun oluştu, lütfen biraz sonra tekrar deneyin.'}
+}));
 </script>
 </body>
 </html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bacikdesign.github.io/macerakutusu/sitemap.xml
