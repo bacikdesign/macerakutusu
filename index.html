@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Macera Kutusu · Okuyan, oynayan, hareket eden çocuklar için</title>
-<meta name="description" content="Macera Kutusu: çocuk gelişimini destekleyen resimli kitaplar, hareketli çizgi filmler ve oyunlar. İlk maceramız: Zıpla, Esne, Yürü; Luna’nın Yolculuğu.">
-<meta property="og:title" content="Macera Kutusu">
-<meta property="og:description" content="Her ay yeni bir kitap, yeni bir oyun, yeni bir macera.">
+<title>Macera Kutusu · Ücretsiz e-kitap: Luna’nın Yolculuğu</title>
+<meta name="description" content="Çocuğunuz okusun, zıplasın, keşfetsin! Ücretsiz bültene katılın, Luna’nın Yolculuğu e-kitabı hemen sizin olsun. Her ay hikâyeler, boyama sayfaları ve hareket oyunları.">
+<meta property="og:title" content="Macera Kutusu · Ücretsiz e-kitap hediye">
+<meta property="og:description" content="Her ay yeni bir kitap, yeni bir oyun, yeni bir macera. Luna’nın Yolculuğu e-kitabı ücretsiz!">
 <meta property="og:image" content="https://bacikdesign.github.io/macerakutusu/img/paylasim.jpg">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
 <meta property="og:url" content="https://bacikdesign.github.io/macerakutusu/">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://bacikdesign.github.io/macerakutusu/">
-<meta name="theme-color" content="#FFF8EA">
+<meta name="theme-color" content="#FFF4DE">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","name":"Macera Kutusu","url":"https://bacikdesign.github.io/macerakutusu/","logo":"https://bacikdesign.github.io/macerakutusu/img/logo.png","sameAs":["https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ"]},
@@ -25,233 +25,362 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
 <style>
-:root{--brown:#4A2A1A;--brown2:#6B4430;--teal:#1F6B5C;--sun:#F2B33D;--coral:#E0614A;--cream:#FFF8EA;--sand:#F6E7C8;--sky:#E4F0F7;--line:rgba(74,42,26,.14)}
+:root{
+ --ink:#3B2215;--ink2:#6E4B39;--cream:#FFF4DE;--paper:#FFFBF2;--sun:#FFC23D;--sun2:#FFE39A;
+ --coral:#FF6B4A;--coral2:#E2502F;--teal:#14806E;--teal2:#0E5F52;--sky:#BFE3F5;--sky2:#E3F3FB;--leaf:#8BC34A;--grape:#7C5CFF;
+ --r:26px;--shadow:0 18px 40px -18px rgba(59,34,21,.35);--line:rgba(59,34,21,.12)
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--brown);font:400 18px/1.6 Literata,Georgia,serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 Nunito,system-ui,sans-serif;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:var(--teal)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.12;margin:0 0 .5em;font-weight:800}
-h2{font-size:clamp(30px,4.2vw,46px)}
-h3{font-size:22px}
-.eyebrow{font-weight:600;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;font-size:14px;margin-bottom:10px}
-section{padding:76px 0}
-/* header */
-header{position:sticky;top:0;z-index:10;background:rgba(255,248,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brown);font-weight:800;font-size:22px}
-.brand img{width:44px;height:44px;object-fit:contain}
-nav a{color:var(--brown);text-decoration:none;font-weight:600;font-size:16px;margin-left:24px}
-nav a:hover{color:var(--teal)}
-nav a.navcta{background:var(--coral);color:#fff;padding:8px 16px;border-radius:999px}
-nav a.navcta:hover{color:#fff;background:#C9503B}
-.pop-img img{max-width:200px}
-@media (max-width:760px){nav{display:none}}
-/* hero */
-.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-start;padding:0;background:url(img/kapak.jpg) 62% 70%/cover}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,234,.94) 0%,rgba(255,248,234,.82) 38%,rgba(255,248,234,0) 62%)}
-.hero .wrap{position:relative;padding-top:clamp(48px,9vh,96px);width:100%}
-.hero h1{font-size:clamp(40px,6vw,72px);max-width:600px}
-.hero p{font-size:clamp(18px,2vw,21px);max-width:500px;color:var(--brown2)}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px}
-.btn.main{background:var(--coral);color:#fff;box-shadow:0 6px 18px rgba(224,97,74,.35)}
-.btn.alt{background:#fff;color:var(--brown);border:2px solid var(--line)}
-.btn:hover{transform:translateY(-1px)}
-@media (max-width:760px){.hero{min-height:auto;padding-bottom:300px;background-position:75% 100%;background-size:auto 420px;background-repeat:no-repeat;background-color:var(--cream)}
- .hero::before{background:linear-gradient(180deg,var(--cream) 55%,rgba(255,248,234,0) 75%)}}
-/* box contents */
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px}
-@media (max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.grid4{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 22px}
-.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
-.card p{margin:0;font-size:16px;color:var(--brown2)}
-.lead{font-size:20px;max-width:700px;color:var(--brown2)}
-/* luna */
-.luna{background:var(--sky)}
-.two{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
-@media (max-width:900px){.two{grid-template-columns:1fr}}
-.video{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(74,42,26,.18);background:#000}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video .soon{position:absolute;inset:0;background:url(img/paylasim.jpg) center/cover}
-.video .soon span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(74,42,26,.82);color:#fff;font-weight:800;padding:12px 22px;border-radius:999px;font-size:17px;white-space:nowrap}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-.facts li{background:#fff;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
-/* moves */
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
-@media (max-width:860px){.grid3{grid-template-columns:1fr}}
-.move{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
-.move img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.move div{padding:18px 20px 22px}
-.move p{margin:0;font-size:16px;color:var(--brown2)}
-/* ages */
-.ages{background:var(--sand)}
-.age{background:var(--cream);border-radius:22px;padding:26px;border:1px solid var(--line)}
-.age .n{font-size:36px;font-weight:800;color:var(--coral);line-height:1}
-.age p{margin:.4em 0 0;font-size:16px;color:var(--brown2)}
-/* parents */
-.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px;margin-top:24px;padding:0;list-style:none}
-@media (max-width:620px){.areas{grid-template-columns:1fr}}
-.areas li{padding-left:34px;position:relative}
-.areas li::before{content:"★";position:absolute;left:0;top:-2px;color:var(--sun);font-size:24px}
-.areas b{display:block}
-.areas span{font-size:16px;color:var(--brown2)}
-.color{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
-/* newsletter */
-.cta{background:var(--teal);color:#fff}
-.cta h2{color:#fff}
-.cta p{opacity:.94}
-.cta a{color:#FFE6A8}
-.bulten{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
-.ekitap{border-radius:10px;box-shadow:0 20px 40px rgba(0,0,0,.3);transform:rotate(-3deg)}
-@media (max-width:820px){.bulten{grid-template-columns:1fr}.ekitap{max-width:220px;margin:0 auto}}
-.signup input[type=text],.signup input[type=email],.signup select{font:inherit;font-size:16px;padding:13px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--brown);width:100%;min-width:0}
-.signup .row{display:flex;gap:10px;margin-bottom:10px}
-.signup .row>*{flex:1}
-@media (max-width:560px){.signup .row{flex-direction:column}}
-.signup .ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin:6px 0 10px}
-.signup .ok input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--coral)}
-.signup button{border:0;cursor:pointer;font-family:inherit}
-.signup button:disabled{opacity:.6}
-.cta .signup button{background:var(--sun);color:var(--brown);box-shadow:none}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:24px;line-height:1.15}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{position:relative}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);background:#fff;border:2px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.center{text-align:center}
+.lead{font-size:clamp(18px,1.8vw,20px);color:var(--ink2);max-width:640px}
+.center .lead{margin-left:auto;margin-right:auto}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* top bar + header */
+.topbar{background:var(--ink);color:#FFE7B8;text-align:center;font-weight:700;font-size:14px;padding:9px 12px}
+.topbar a{color:var(--sun);text-decoration:none;border-bottom:2px solid currentColor}
+header{position:sticky;top:0;z-index:20;background:rgba(255,244,222,.86);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 24px "Baloo 2",sans-serif}
+.brand img{width:42px;height:42px;object-fit:contain}
+nav{display:flex;align-items:center;gap:26px}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
+nav a:hover{color:var(--coral2)}
+@media (max-width:860px){nav a:not(.btn){display:none}}
+@media (max-width:560px){.brand{font-size:20px}.brand img{width:36px;height:36px}header .wrap{height:60px}nav .btn-sm{padding:9px 14px;font-size:14px}.topbar{font-size:13px}.topbar .long{display:none}}
+
+/* buttons + form */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:800 17px Nunito,sans-serif;text-decoration:none;padding:15px 26px;border-radius:999px;transition:transform .15s ease,box-shadow .15s ease,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 6px 0 var(--coral2),0 14px 24px -8px rgba(226,80,47,.55)}
+.btn-coral:hover{box-shadow:0 8px 0 var(--coral2),0 18px 28px -8px rgba(226,80,47,.6)}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 6px 0 #D99A12}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.btn-sm{padding:10px 18px;font-size:15px;box-shadow:0 4px 0 var(--coral2)}
+.signup .field{display:flex;gap:8px;background:#fff;border-radius:999px;padding:7px;box-shadow:var(--shadow);border:2px solid #fff;transition:border-color .2s}
+.signup .field:focus-within{border-color:var(--sun)}
+.signup input[type=email]{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 17px Nunito,sans-serif;color:var(--ink);padding:0 16px}
+.signup .field .btn{flex:none}
+@media (max-width:520px){.signup .field{flex-direction:column;border-radius:24px;padding:8px}.signup input[type=email]{padding:14px 12px}.signup .field .btn{width:100%}}
+.signup .ok{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;line-height:1.45;margin:12px 4px 0;color:var(--ink2);cursor:pointer}
+.signup .ok input{margin:2px 0 0;width:18px;height:18px;flex:none;accent-color:var(--coral)}
+.signup .ok a{color:inherit}
 .hp{position:absolute;left:-9999px}
-.msg{font-size:15px;min-height:1.4em;margin-top:6px}
-.msg.err{color:#FFD3C2;font-weight:600}
-.pop .msg.err{color:#B3402C}
-.done b{font-size:20px}
-.done p{margin:.3em 0 14px}
-.cta .yt{font-size:15px;margin-top:14px}
+.msg{font-weight:700;font-size:14.5px;min-height:1.2em;margin:8px 4px 0}
+.msg.err{color:#C4381B}
+.trust{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-weight:700;font-size:14.5px;color:var(--ink2)}
+.trust span::before{content:"✓";color:var(--teal);margin-right:6px;font-weight:800}
+.done{background:#fff;border-radius:22px;padding:20px 22px;box-shadow:var(--shadow);animation:pop .4s ease}
+.done b{font:800 22px "Baloo 2",sans-serif;display:block}
+.done p{margin:.2em 0 12px;color:var(--ink2)}
+.done .ages{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.done .ages button{font:700 14px Nunito,sans-serif;border:2px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer}
+.done .ages button:hover,.done .ages button.on{border-color:var(--teal);background:#E2F4F0}
+.done small{display:block;color:var(--ink2);font-weight:700;margin-top:14px}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 85% -10%,var(--sky) 0,transparent 60%),radial-gradient(900px 600px at -10% 110%,#FFE1B3 0,transparent 60%),var(--cream);padding:44px 0 110px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+@media (max-width:940px){.hero{padding:36px 0 100px}.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(40px,5vw,66px);margin-bottom:.3em}
+.hero h1 .hl{color:var(--coral);position:relative;white-space:nowrap}
+.hero h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.22em;background:var(--sun2);z-index:-1;border-radius:6px;transform:rotate(-1.5deg)}
+.hero .lead{margin:0 0 26px}
+.hero .lead b{color:var(--ink)}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;font-weight:800;font-size:14px;padding:7px 14px 7px 8px;border-radius:999px;margin-bottom:18px}
+.badge i{font-style:normal;background:var(--sun);color:var(--ink);border-radius:999px;padding:2px 10px}
+/* book mockup */
+.stage{position:relative;aspect-ratio:1/1;max-width:540px;margin:0 auto;width:100%}
+.blob{position:absolute;inset:6% 0 4% 6%;background:url(img/sahne07.jpg) 42% 55%/cover;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;box-shadow:var(--shadow);animation:morph 14s ease-in-out infinite}
+@keyframes morph{50%{border-radius:58% 42% 52% 48%/44% 56% 44% 56%}}
+.book{position:absolute;left:4%;bottom:2%;width:52%;transform:perspective(1200px) rotateY(-22deg) rotateZ(-4deg);transform-style:preserve-3d;animation:float 6s ease-in-out infinite}
+.book img{border-radius:4px 10px 10px 4px;box-shadow:-2px 0 0 #d9c7a8 inset,18px 26px 40px -10px rgba(59,34,21,.55)}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(255,255,255,.15) 60%,transparent);border-radius:4px 0 0 4px;z-index:1}
+.book::after{content:"";position:absolute;top:2%;bottom:2%;right:-3.5%;width:4%;background:repeating-linear-gradient(90deg,#fff 0 2px,#eadfcb 2px 3px);transform:rotateY(70deg);transform-origin:left}
+@keyframes float{50%{transform:perspective(1200px) rotateY(-18deg) rotateZ(-2deg) translateY(-10px)}}
+.free{position:absolute;right:4%;top:4%;width:120px;height:120px;border-radius:50%;background:var(--coral);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:800 24px/1 "Baloo 2",sans-serif;transform:rotate(12deg);box-shadow:0 10px 24px -8px rgba(226,80,47,.7);animation:wob 4s ease-in-out infinite}
+.free small{display:block;font:800 13px Nunito,sans-serif;opacity:.95;margin-top:4px}
+@keyframes wob{50%{transform:rotate(4deg) scale(1.04)}}
+.sticker{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font-weight:800;font-size:15px;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.sticker .e{font-size:24px}
+.s1{right:-2%;bottom:24%;animation:float2 5s ease-in-out infinite}
+.s2{left:-4%;top:14%;animation:float2 6s ease-in-out -2s infinite}
+@keyframes float2{50%{transform:translateY(-10px) rotate(-2deg)}}
+@media (max-width:520px){.free{width:92px;height:92px;font-size:18px}.sticker{font-size:13px;padding:8px 10px}.s2{left:0}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;line-height:0}
+.wave svg{width:100%;height:80px}
+
+/* marquee */
+.marquee{background:var(--teal);color:#fff;overflow:hidden;padding:14px 0;transform:rotate(-1.2deg);margin:-30px -10px 0;position:relative;z-index:2;box-shadow:0 10px 30px -14px rgba(20,128,110,.8)}
+.marquee .track{display:flex;gap:40px;width:max-content;animation:slide 28s linear infinite;font:800 22px "Baloo 2",sans-serif}
+.marquee span{display:flex;align-items:center;gap:10px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* cards */
+.sec{padding:96px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease}
+.card:hover{transform:translateY(-6px) rotate(-.4deg)}
+.card .pic{aspect-ratio:16/10;overflow:hidden;position:relative}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .tag{position:absolute;left:14px;top:14px;background:var(--sun);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+.card .body{padding:20px 22px 24px}
+.card p{margin:0;color:var(--ink2)}
+.c2 .tag{background:var(--sky)}.c3 .tag{background:#FFD0C2}
+
+/* steps */
+.steps{background:var(--cream)}
+.stepgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px;counter-reset:s}
+@media (max-width:820px){.stepgrid{grid-template-columns:1fr}}
+.step{background:#fff;border-radius:var(--r);padding:28px 24px;position:relative;border:2px dashed rgba(59,34,21,.18)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-20px;left:22px;width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;font:800 24px/44px "Baloo 2",sans-serif;text-align:center;box-shadow:0 4px 0 var(--coral2)}
+.step .e{font-size:38px;margin:6px 0 8px}
+.step p{margin:0;color:var(--ink2)}
+
+/* video */
+.film{background:var(--teal2);color:#fff;overflow:hidden}
+.film::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(255,194,61,.12);right:-160px;top:-160px}
+.film .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;position:relative}
+@media (max-width:900px){.film .wrap{grid-template-columns:1fr}}
+.film h2{color:#fff}
+.film p{color:#D5F0EA}
+.film .kicker{background:rgba(255,255,255,.1);color:var(--sun);border-color:rgba(255,255,255,.2)}
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:6px solid #fff;transform:rotate(-1deg)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.facts li{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14.5px}
+
+/* moves */
+.moves{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 26px;margin-top:36px;scrollbar-width:thin}
+.move{scroll-snap-align:start;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.move img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.move div{padding:16px 20px 20px}
+.move b{font:800 22px "Baloo 2",sans-serif;display:block}
+.move span{color:var(--ink2);font-size:15.5px}
+
+/* parents */
+.parents .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:900px){.parents .wrap{grid-template-columns:1fr}}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+@media (max-width:520px){.areas{grid-template-columns:1fr}}
+.area{background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 10px 24px -16px rgba(59,34,21,.4)}
+.area .e{font-size:26px}
+.area b{display:block;font-weight:800}
+.area span{font-size:15px;color:var(--ink2)}
+.colorpg{background:#fff;border-radius:var(--r);padding:14px;box-shadow:var(--shadow);transform:rotate(2deg);position:relative}
+.colorpg::after{content:"Boyama sayfası";position:absolute;top:-14px;right:20px;background:var(--grape);color:#fff;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px;transform:rotate(-4deg)}
+.ages-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.ages-row span{background:var(--cream);border:2px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:800;font-size:15px}
+
+/* box teaser */
+.teaser{background:linear-gradient(135deg,#FFE7B8,#FFD0C2);border-radius:36px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;box-shadow:var(--shadow)}
+.teaser img{width:150px}
+@media (max-width:700px){.teaser{grid-template-columns:1fr;text-align:center;padding:30px 22px}.teaser img{margin:0 auto;width:120px}}
+.teaser p{margin:0;color:var(--ink2);font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+@media (max-width:700px){.chips{justify-content:center}}
+.chips span{background:rgba(255,255,255,.7);border-radius:999px;padding:5px 12px;font-weight:800;font-size:14px}
+
+/* final cta */
+.final{padding:40px 0 100px}
+.cta{background:var(--coral);border-radius:40px;padding:56px 48px;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;overflow:hidden;box-shadow:0 30px 60px -24px rgba(226,80,47,.7)}
+.cta::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.1);left:-120px;bottom:-200px}
+.cta h2{color:#fff;position:relative}
+.cta .lead{color:#FFE9E2;position:relative;margin-bottom:24px}
+.cta .signup{position:relative}
+.cta .signup .ok,.cta .trust{color:#FFE9E2}
+.cta .trust span::before{color:var(--sun)}
+.cta .msg.err{color:#FFF1C9}
+.cta .btn-coral{background:var(--ink);box-shadow:0 6px 0 #1E100A}
+.cta .done{color:var(--ink)}
+.cta .book2{width:78%;margin:0 auto;transform:rotate(6deg);box-shadow:20px 30px 50px -12px rgba(0,0,0,.45);border-radius:6px 12px 12px 6px}
+@media (max-width:860px){.cta{grid-template-columns:1fr;padding:36px 22px;border-radius:30px}.cta .book2{width:56%}}
+
+footer{padding:30px 0 90px;font-size:15px;color:var(--ink2);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink2)}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+/* mobile sticky bar */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 18px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .35s ease}
+.dock.show{transform:none}
+.dock b{font-size:15px}
+@media (max-width:760px){.dock{display:flex}}
+
 /* pop-up */
 .pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px}
 .pop[hidden]{display:none}
-.pop-bg{position:absolute;inset:0;background:rgba(40,22,12,.55);backdrop-filter:blur(3px)}
-.pop-box{position:relative;background:var(--cream);border-radius:26px;max-width:760px;width:100%;display:grid;grid-template-columns:260px 1fr;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);max-height:calc(100vh - 32px);overflow-y:auto;animation:in .35s ease}
-@keyframes in{from{opacity:0;transform:translateY(16px) scale(.98)}}
-.pop-img{background:var(--sand);display:grid;place-items:center;padding:26px;position:relative}
-.pop-img img{border-radius:8px;box-shadow:0 14px 30px rgba(74,42,26,.3);transform:rotate(-3deg)}
+.pop-bg{position:absolute;inset:0;background:rgba(30,16,9,.6);backdrop-filter:blur(4px)}
+.pop-box{position:relative;background:var(--cream);border-radius:32px;max-width:780px;width:100%;display:grid;grid-template-columns:280px 1fr;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.4);max-height:calc(100vh - 32px);overflow-y:auto;animation:pop .35s ease}
+.pop-img{background:url(img/sahne07.jpg) 40% 50%/cover;position:relative;min-height:240px}
+.pop-img img{position:absolute;left:50%;top:50%;width:62%;transform:translate(-50%,-50%) rotate(-6deg);border-radius:4px 10px 10px 4px;box-shadow:16px 24px 40px -10px rgba(0,0,0,.55)}
 .pop-img span{position:absolute;top:16px;left:16px;background:var(--coral);color:#fff;font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px}
-.pop-body{padding:30px 28px 22px}
-.pop-body h2{font-size:28px}
-.pop-body p{font-size:16px;color:var(--brown2);margin:0 0 14px}
-.pop-body .signup>*{margin-bottom:9px}
-.pop-body .signup .btn{width:100%}
-.pop-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.85);font-size:26px;line-height:1;color:var(--brown);cursor:pointer;z-index:2}
-.pop-no{background:none;border:0;color:var(--brown2);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;display:block;margin:2px auto 0}
-@media (max-width:640px){.pop-box{grid-template-columns:1fr}.pop-img{padding:18px}.pop-img img{max-width:130px}.pop-body{padding:20px 20px 16px}.pop-body h2{font-size:23px}}
-footer{padding:34px 0;font-size:15px;color:var(--brown2)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.pop-body{padding:34px 30px 24px}
+.pop-body h2{font-size:34px}
+.pop-body p{color:var(--ink2);margin:0 0 18px}
+.pop-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:24px;line-height:1;color:var(--ink);cursor:pointer;z-index:2;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.pop-no{background:none;border:0;color:var(--ink2);text-decoration:underline;font:600 14px Nunito,sans-serif;cursor:pointer;display:block;margin:12px auto 0}
+@media (max-width:660px){.pop-box{grid-template-columns:1fr}.pop-img{min-height:190px}.pop-img img{width:38%}.pop-body{padding:22px 20px 18px}.pop-body h2{font-size:27px}}
 </style>
 </head>
 <body>
 
+<div class="topbar">🎁 Hediye: <a href="#katil" data-hediye>Luna’nın Yolculuğu e-kitabı ücretsiz<span class="long">, hemen alın</span> →</a></div>
+
 <header>
  <div class="wrap">
   <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
-  <nav><a href="#kutu">Kutuda neler var?</a><a href="#luna">İlk macera</a><a href="#yas">Yaş grupları</a><a href="#ebeveyn">Ebeveynler için</a><a href="#bulten" class="navcta" data-hediye>Ücretsiz e-kitap</a></nav>
+  <nav><a href="#bulten">Bültende ne var?</a><a href="#film">Çizgi film</a><a href="#ebeveyn">Ebeveynler için</a><a class="btn btn-coral btn-sm" href="#katil" data-hediye>🎁 E-kitap</a></nav>
  </div>
 </header>
 
-<section class="hero">
+<section class="hero" id="katil">
  <div class="wrap">
-  <div class="eyebrow">Oku · Oyna · Hareket et</div>
-  <h1>Her ay yeni bir kitap, yeni bir oyun, yeni bir macera</h1>
-  <p>Macera Kutusu; resimli kitapları, çizgi filmleri ve hareket oyunlarını bir araya getirir. Çocuklar hikâyeyi dinler, sonra kalkıp kahramanla birlikte zıplar, esner, yürür.</p>
-  <div class="btns"><a class="btn main" href="#luna">Luna’nın filmini izle</a><a class="btn alt" href="#bulten" data-hediye>🎁 Ücretsiz e-kitap</a></div>
- </div>
-</section>
-
-<section id="kutu">
- <div class="wrap">
-  <div class="eyebrow">Kutuda neler var?</div>
-  <h2>Bir hikâye, dört farklı yoldan</h2>
-  <p class="lead">Her ayın kutusu tek bir hikâye ve tek bir tema etrafında hazırlanır. Çocuk aynı maceraya kitapla, filmle, oyunla ve ailesiyle birlikte tekrar tekrar döner.</p>
-  <div class="grid4">
-   <div class="card"><div class="ic" style="background:#FDE7C2">📖</div><h3>Resimli kitap</h3><p>Suluboya resimlerle hazırlanmış, sesli okumaya uygun basılı hikâye kitabı.</p></div>
-   <div class="card"><div class="ic" style="background:#DCEBF5">🎬</div><h3>Çizgi film</h3><p>Kitabın seslendirmeli, altyazılı hareketli versiyonu. Kitaptaki karekodla açılır.</p></div>
-   <div class="card"><div class="ic" style="background:#FBD9D1">🐸</div><h3>Oyun ve etkinlik</h3><p>Hikâyedeki hareketleri oyuna çeviren kartlar, boyama ve el işi etkinlikleri.</p></div>
-   <div class="card"><div class="ic" style="background:#D7EBE3">🌱</div><h3>Ebeveyn rehberi</h3><p>Bu ay hangi gelişim alanını desteklediğimizi ve evde nasıl pekiştirebileceğinizi anlatan kısa rehber.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="luna" id="luna">
- <div class="wrap two">
-  <div class="video" id="video" data-youtube="VtKNKm3L3-U">
-   <div class="soon"><span>Film çok yakında burada</span></div>
-  </div>
   <div>
-   <div class="eyebrow">İlk macera</div>
-   <h2>Zıpla, Esne, Yürü; Luna’nın Yolculuğu</h2>
-   <p>Luna, dedesinin tavan arasında bulduğu haritadaki macera kutusunu aramaya çıkar. Yol upuzun, taşlı ve çukurludur; Luna sinirlenir, yorulur, vazgeçmek ister. Yolda tanıştığı meraklı mirket Fiko ile birlikte yaşadığı her zorluğun aslında bir maceraya dönüştüğünü keşfeder.</p>
-   <ul class="facts"><li>4–6 yaş</li><li>48 sayfa</li><li>7 dakikalık çizgi film</li><li>Duygu düzenleme</li><li>Kaba motor becerileri</li></ul>
-  </div>
- </div>
-</section>
-
-<section id="hareket">
- <div class="wrap">
-  <div class="eyebrow">Hikâyeden oyuna</div>
-  <h2>Dinle, sonra sen de yap!</h2>
-  <p class="lead">Luna’nın hikâyesi, çocukları kitabın başından kaldırıp harekete davet eder. Her durak bir oyun olur.</p>
-  <div class="grid3">
-   <div class="move"><img src="img/sahne07.jpg" alt="Luna ve Fiko kurbağa gibi zıplıyor" loading="lazy"><div><h3>Kurbağa gibi zıpla</h3><p>Su birikintisinin karşısına geçmek için çömel, gerin ve hoop!</p></div></div>
-   <div class="move"><img src="img/sahne09.jpg" alt="Fiko yılan gibi kıvrılıyor" loading="lazy"><div><h3>Yılan gibi kıvrıl</h3><p>Taşların arasından kıvrıla kıvrıla geç; denge ve esneklik bir arada.</p></div></div>
-   <div class="move"><img src="img/sahne11.jpg" alt="Fiko yengeç gibi yürüyor" loading="lazy"><div><h3>Yengeç gibi yürü</h3><p>Dar köprüden yan yan yürüyerek geç; koordinasyon ve sabır.</p></div></div>
-  </div>
- </div>
-</section>
-
-<section class="ages" id="yas">
- <div class="wrap">
-  <div class="eyebrow">Yaş grupları</div>
-  <h2>Her yaşa kendi macerası</h2>
-  <p class="lead">Ayın teması bütün yaş gruplarında ortaktır; anlatım ve oyunlar çocuğun gelişim dönemine göre değişir. Kardeşler aynı hikâyeyi birlikte yaşayabilir.</p>
-  <div class="grid3">
-   <div class="age"><div class="n">2–4 yaş</div><p>Az metin, büyük resimler, taklit ve hareket oyunları. Dinleme ve kelime dağarcığı.</p></div>
-   <div class="age"><div class="n">4–6 yaş</div><p>Duyguların anlatıldığı hikâyeler, hareket ve denge oyunları, boyama etkinlikleri.</p></div>
-   <div class="age"><div class="n">6–8 yaş</div><p>Daha uzun hikâyeler, problem çözme görevleri, okuma ve yazmaya yönelik etkinlikler.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="ebeveyn">
- <div class="wrap two">
-  <div>
-   <div class="eyebrow">Ebeveynler için</div>
-   <h2>Ekran değil, birlikte geçen zaman</h2>
-   <p>Çizgi film, hikâyeye giden kapılardan sadece biri. Asıl amaç; kitabı birlikte okumak, hareketleri birlikte yapmak ve çocuğun yaşadığı duyguları konuşabilmek.</p>
-   <ul class="areas">
-    <li><b>Kaba motor becerileri</b><span>Zıplama, denge, koordinasyon</span></li>
-    <li><b>Duygu düzenleme</b><span>Öfke, sabırsızlık ve hayal kırıklığıyla baş etme</span></li>
-    <li><b>Problem çözme</b><span>Engelleri yaratıcı yollarla aşma</span></li>
-    <li><b>Dil ve okuma</b><span>Sesli okuma, anlatma, yeni kelimeler</span></li>
-   </ul>
-  </div>
-  <div class="color"><img src="img/boyama1.jpg" alt="Luna boyama sayfası" loading="lazy"></div>
- </div>
-</section>
-
-<section class="cta" id="bulten">
- <div class="wrap bulten">
-  <img class="ekitap" src="img/e-kitap-kapak.jpg" alt="Luna’nın Yolculuğu e-kitap kapağı" loading="lazy">
-  <div>
-   <div class="eyebrow" style="color:#FFE6A8">Ücretsiz aylık bülten</div>
-   <h2>Bültene katılın, ilk kitabımız hediye!</h2>
-   <p>Kaydolduğunuzda <b>Luna’nın Yolculuğu</b> e-kitabı hemen sizin olur. Her ay yeni kitaplarımızdan bölümler, boyama sayfaları ve hareket oyunları ücretsiz olarak e-postanıza gelir.</p>
+   <div class="badge"><i>Ücretsiz</i> 24 sayfalık resimli e-kitap</div>
+   <h1>Çocuğunuz okusun, <span class="hl">zıplasın</span>, keşfetsin!</h1>
+   <p class="lead">E-posta adresinizi yazın, <b>Luna’nın Yolculuğu</b> e-kitabı saniyeler içinde sizin olsun. Her ay da yeni hikâyeler, boyama sayfaları ve hareket oyunları ücretsiz gelsin.</p>
    <form class="signup" novalidate>
-    <div class="row"><input name="ad" type="text" placeholder="Adınız" autocomplete="given-name" aria-label="Adınız">
-     <input name="email" type="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz"></div>
-    <div class="row"><select name="yas" aria-label="Çocuğunuzun yaşı"><option value="">Çocuğunuzun yaşı</option><option>2–4 yaş</option><option>4–6 yaş</option><option>6–8 yaş</option><option>Birden fazla çocuk</option></select>
-     <button type="submit" class="btn main">E-kitabı gönder</button></div>
-    <label class="ok"><input type="checkbox" name="onay" required> <span>Macera Kutusu bülteni ve duyurularının e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <div class="field"><input type="email" name="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz"><button class="btn btn-coral" type="submit">E-kitabı gönder →</button></div>
+    <label class="ok"><input type="checkbox" name="onay" required><span>Bülten ve duyuruların e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="msg" role="status"></div>
    </form>
-   <p class="yt">Yeni videolar için <a id="yt" href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ?sub_confirmation=1" target="_blank" rel="noopener">YouTube kanalımıza</a> da abone olabilirsiniz.</p>
+   <div class="trust"><span>%100 ücretsiz</span><span>Reklam ve spam yok</span><span>İstediğiniz an ayrılın</span></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+   <div class="blob"></div>
+   <div class="book"><img src="img/e-kitap-kapak.jpg" alt=""></div>
+   <div class="free">Hediye<small>e-kitap</small></div>
+   <div class="sticker s1"><span class="e">🐸</span>Kurbağa gibi zıpla!</div>
+   <div class="sticker s2"><span class="e">🦀</span>Yan yan yürü!</div>
+  </div>
+ </div>
+ <div class="wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40 C240 90 480 0 720 30 S1200 80 1440 30 V80 H0Z" fill="#FFFBF2"/></svg></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+ <span>🐸 Kurbağa gibi zıpla</span><span>🐍 Yılan gibi kıvrıl</span><span>🦀 Yengeç gibi yürü</span><span>🦘 Kanguru gibi hopla</span><span>🐦 Kuş gibi kanat çırp</span><span>📖 Birlikte oku</span><span>🎨 Boya, çiz</span>
+ <span>🐸 Kurbağa gibi zıpla</span><span>🐍 Yılan gibi kıvrıl</span><span>🦀 Yengeç gibi yürü</span><span>🦘 Kanguru gibi hopla</span><span>🐦 Kuş gibi kanat çırp</span><span>📖 Birlikte oku</span><span>🎨 Boya, çiz</span>
+</div></div>
+
+<section class="sec" id="bulten">
+ <div class="wrap center">
+  <div class="kicker">📬 Her ay e-postanızda</div>
+  <h2 class="rv">Ekran başında değil,<br>hikâyenin içinde!</h2>
+  <p class="lead rv">Bültenimiz kısa ve keyiflidir: Ayda bir kez, o ayın hikâyesinden seçilmiş bölümler ve evde hemen oynanabilecek etkinlikler.</p>
+  <div class="grid3" style="text-align:left">
+   <div class="card rv"><div class="pic"><img src="img/sahne06.jpg" alt="Luna su birikintisinin üstünden zıplıyor" loading="lazy"><span class="tag">📖 Hikâye</span></div><div class="body"><h3>Yeni kitaplardan bölümler</h3><p>Her ay yeni bir kahraman, yeni bir macera. Sesli okumaya uygun, suluboya resimli sayfalar.</p></div></div>
+   <div class="card c2 rv"><div class="pic"><img src="img/boyama1.jpg" alt="Boyama sayfası" loading="lazy" style="object-position:50% 30%"><span class="tag">🎨 Boyama</span></div><div class="body"><h3>Yazdır, boya, keyfini çıkar</h3><p>Hikâyenin kahramanlarıyla hazırlanmış, yazdırmaya hazır boyama ve etkinlik sayfaları.</p></div></div>
+   <div class="card c3 rv"><div class="pic"><img src="img/sahne07.jpg" alt="Luna ve Fiko zıplıyor" loading="lazy"><span class="tag">🐸 Hareket</span></div><div class="body"><h3>Hareket oyunları</h3><p>Zıpla, kıvrıl, dengede dur! Hikâyeyi bedenle yaşatan, enerji attıran mini oyunlar.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec steps">
+ <div class="wrap center">
+  <div class="kicker">⚡ 10 saniyede hazır</div>
+  <h2 class="rv">Nasıl çalışır?</h2>
+  <div class="stepgrid" style="text-align:left">
+   <div class="step rv"><div class="e">✉️</div><h3>E-postanızı yazın</h3><p>Sadece e-posta adresiniz yeterli. Üyelik yok, şifre yok.</p></div>
+   <div class="step rv"><div class="e">📚</div><h3>E-kitabı hemen indirin</h3><p>Luna’nın Yolculuğu anında ekranınızda; bağlantısı e-postanıza da gelir.</p></div>
+   <div class="step rv"><div class="e">🎈</div><h3>Her ay yeni macera</h3><p>Ayda bir e-posta: yeni hikâyeler, boyama sayfaları, hareket oyunları.</p></div>
+  </div>
+  <p style="margin-top:36px"><a class="btn btn-coral" href="#katil" data-hediye>Ücretsiz e-kitabı al</a></p>
+ </div>
+</section>
+
+<section class="sec film" id="film">
+ <div class="wrap">
+  <div class="video rv" id="video" data-youtube="VtKNKm3L3-U"></div>
+  <div class="rv">
+   <div class="kicker">🎬 Çizgi film</div>
+   <h2>Luna’nın Yolculuğu</h2>
+   <p>Luna, dedesinin tavan arasında bulduğu haritadaki macera kutusunu aramaya çıkar. Yol upuzun, taşlı ve çukurludur; Luna sinirlenir, yorulur, vazgeçmek ister. Meraklı mirket Fiko ile birlikte her zorluğun aslında bir maceraya dönüştüğünü keşfeder.</p>
+   <ul class="facts"><li>4–6 yaş</li><li>7 dakika</li><li>Duygu düzenleme</li><li>Kaba motor becerileri</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="kicker">🤸 Hikâyeden oyuna</div>
+  <h2 class="rv">Dinle, sonra sen de yap!</h2>
+  <p class="lead rv">Kitabın her durağı bir hareket molası. Çocuklar dinlerken yerinden kalkar, kahramanla birlikte oynar.</p>
+  <div class="moves">
+   <div class="move"><img src="img/sahne07.jpg" alt="" loading="lazy"><div><b>🐸 Kurbağa gibi zıpla</b><span>Çömel, gerin ve hoop! Su birikintisinin karşısına geç.</span></div></div>
+   <div class="move"><img src="img/sahne09.jpg" alt="" loading="lazy"><div><b>🐍 Yılan gibi kıvrıl</b><span>Taşların arasından kıvrıla kıvrıla geç.</span></div></div>
+   <div class="move"><img src="img/sahne11.jpg" alt="" loading="lazy"><div><b>🦀 Yengeç gibi yürü</b><span>Dar köprüyü yan yan yürüyerek geç.</span></div></div>
+   <div class="move"><img src="img/sahne17.jpg" alt="" loading="lazy"><div><b>🦘 Kanguru gibi hopla</b><span>Eve dönüş yolunda zıpla, kanat çırp!</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec parents" id="ebeveyn" style="background:var(--sky2)">
+ <div class="wrap">
+  <div>
+   <div class="kicker">🌱 Ebeveynler için</div>
+   <h2 class="rv">Her hikâye bir gelişim adımı</h2>
+   <p class="lead rv">Hikâyelerimiz çocukların zorlandığı duyguları tanımasına, sabretmesine ve problemleri yaratıcı yollarla çözmesine yardım eder.</p>
+   <div class="areas">
+    <div class="area rv"><div class="e">🤸</div><b>Kaba motor</b><span>Zıplama, denge, koordinasyon</span></div>
+    <div class="area rv"><div class="e">💛</div><b>Duygu düzenleme</b><span>Öfke ve sabırsızlıkla baş etme</span></div>
+    <div class="area rv"><div class="e">🧩</div><b>Problem çözme</b><span>Engelleri yaratıcı yollarla aşma</span></div>
+    <div class="area rv"><div class="e">🗣️</div><b>Dil ve okuma</b><span>Sesli okuma, anlatma, yeni kelimeler</span></div>
+   </div>
+   <div class="ages-row"><span>2–4 yaş</span><span>4–6 yaş</span><span>6–8 yaş</span></div>
+  </div>
+  <div class="colorpg rv"><img src="img/boyama1.jpg" alt="Luna ve Fiko boyama sayfası" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="sec" style="padding-bottom:40px">
+ <div class="wrap">
+  <div class="teaser rv">
+   <img src="img/ikon.png" alt="">
+   <div>
+    <div class="kicker" style="background:rgba(255,255,255,.7)">📦 Çok yakında</div>
+    <h2 style="font-size:clamp(28px,3.6vw,40px)">Macera Kutusu kapınıza geliyor</h2>
+    <p>Basılı kitap, oyun kartları, etkinlikler ve ebeveyn rehberi; her ay tek bir kutuda. Bülten aboneleri ilk haberi alır.</p>
+    <div class="chips"><span>📖 Resimli kitap</span><span>🃏 Oyun kartları</span><span>✂️ Etkinlikler</span><span>📝 Ebeveyn rehberi</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <div class="cta">
+   <div>
+    <h2>Luna sizi bekliyor! 🎈</h2>
+    <p class="lead">E-posta adresinizi yazın, e-kitap hemen sizin olsun. Bülten tamamen ücretsizdir, dilediğiniz an ayrılabilirsiniz.</p>
+    <form class="signup" novalidate>
+     <div class="field"><input type="email" name="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz"><button class="btn btn-coral" type="submit">E-kitabı gönder →</button></div>
+     <label class="ok"><input type="checkbox" name="onay" required><span>Bülten ve duyuruların e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
+     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+     <div class="msg" role="status"></div>
+    </form>
+    <div class="trust"><span>%100 ücretsiz</span><span>Spam yok</span><span>Tek tıkla ayrılma</span></div>
+   </div>
+   <img class="book2" src="img/e-kitap-kapak.jpg" alt="Luna’nın Yolculuğu e-kitap kapağı" loading="lazy">
   </div>
  </div>
 </section>
@@ -259,69 +388,91 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <footer>
  <div class="wrap">
   <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
-  <div><a href="gizlilik.html">Gizlilik ve KVKK</a> · <a href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ" target="_blank" rel="noopener">YouTube</a> · © 2026 Macera Kutusu</div>
+  <div><a href="gizlilik.html">Gizlilik ve KVKK</a> · <a href="https://www.youtube.com/channel/UCtT_DFlWoKeTKcdUu2rWPRQ?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a> · © 2026 Macera Kutusu</div>
  </div>
 </footer>
 
-<!-- signup pop-up: opens once after a while, or from any [data-hediye] button -->
+<div class="dock" id="dock"><b>🎁 Ücretsiz e-kitap</b><a class="btn btn-coral btn-sm" href="#katil" data-hediye>Hemen al</a></div>
+
+<!-- sign-up pop-up -->
 <div class="pop" id="pop" hidden>
  <div class="pop-bg" data-kapat></div>
  <div class="pop-box" role="dialog" aria-modal="true" aria-labelledby="pop-baslik">
   <button class="pop-x" data-kapat aria-label="Kapat">×</button>
-  <div class="pop-img"><img src="img/e-kitap-kapak.jpg" alt=""><span>Hediye</span></div>
+  <div class="pop-img"><span>🎁 Hediye</span><img src="img/e-kitap-kapak.jpg" alt=""></div>
   <div class="pop-body">
-   <h2 id="pop-baslik">Luna’nın Yolculuğu e-kitabı hediye!</h2>
-   <p>Ücretsiz aylık bültenimize katılın; ilk kitabımızın dijital versiyonu hemen sizin olsun. Her ay yeni kitaplardan bölümler, boyama sayfaları ve hareket oyunları da e-postanıza gelsin.</p>
+   <h2 id="pop-baslik">E-kitabınız hazır! 🎁</h2>
+   <p>E-posta adresinizi yazın, <b>Luna’nın Yolculuğu</b> e-kitabını hemen indirin. Her ay yeni hikâyeler ve oyunlar da ücretsiz gelsin.</p>
    <form class="signup" novalidate>
-    <input name="ad" type="text" placeholder="Adınız" autocomplete="given-name" aria-label="Adınız">
-    <input name="email" type="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz">
-    <select name="yas" aria-label="Çocuğunuzun yaşı"><option value="">Çocuğunuzun yaşı</option><option>2–4 yaş</option><option>4–6 yaş</option><option>6–8 yaş</option><option>Birden fazla çocuk</option></select>
-    <label class="ok"><input type="checkbox" name="onay" required> <span>Bülten ve duyuruların e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
-    <button type="submit" class="btn main">Ücretsiz e-kitabı gönder</button>
+    <div class="field"><input type="email" name="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-label="E-posta adresiniz"><button class="btn btn-coral" type="submit">Gönder</button></div>
+    <label class="ok"><input type="checkbox" name="onay" required><span>Bülten ve duyuruların e-postama gönderilmesine izin veriyorum. <a href="gizlilik.html" target="_blank">Aydınlatma metni</a></span></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="msg" role="status"></div>
    </form>
-   <button class="pop-no" data-kapat>Şimdi değil</button>
+   <button class="pop-no" data-kapat>Hayır teşekkürler, hediye istemiyorum</button>
   </div>
  </div>
 </div>
 
 <script>
-// Fill in the YouTube video id on #video (data-youtube) to replace the placeholder with the player.
-const v=document.getElementById('video'),id=v.dataset.youtube;
-if(id)v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" title="Luna’nın Yolculuğu" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>';
+// YouTube player (privacy-enhanced) from data-youtube
+const v=document.getElementById('video');
+v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.youtube+'?rel=0" title="Luna’nın Yolculuğu" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>';
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
 // ---- newsletter sign-up ----
 const EBOOK=new URL('e-kitap/Luna-nin-Yolculugu-e-kitap.pdf',location.href).href;
-const API='https://script.google.com/macros/s/AKfycbx4jNnVIVgKjfmGVuqMByFVKpOPSkm0V-PvsvFw440HKIC1E5W3lsjkVokpOUI37R71/exec';   // Google Apps Script web app: writes the sign-up to the Macera Kutusu sheet and sends the welcome e-mail
+const API='https://script.google.com/macros/s/AKfycbx4jNnVIVgKjfmGVuqMByFVKpOPSkm0V-PvsvFw440HKIC1E5W3lsjkVokpOUI37R71/exec';   // Google Apps Script: writes to the Macera Kutusu sheet and sends the welcome e-mail
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const pop=document.getElementById('pop');
-function openPop(){if(store.get('mk_kayit'))return;pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[name=email]').focus(),50)}
+const joined=()=>!!store.get('mk_kayit');
+const post=data=>fetch(API,{method:'POST',body:new URLSearchParams(data)}).then(r=>r.json());
+
+// pop-up: once a week at most; on exit intent (desktop), after 25 s, or from any [data-hediye] link when the hero form is off screen
+const pop=document.getElementById('pop'),hero=document.getElementById('katil');
+function openPop(){if(joined()||!pop.hidden)return;pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[type=email]').focus(),60)}
 function closePop(){pop.hidden=true;document.body.style.overflow='';store.set('mk_pop',Date.now())}
 pop.querySelectorAll('[data-kapat]').forEach(b=>b.addEventListener('click',closePop));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)closePop()});
-document.querySelectorAll('[data-hediye]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();if(store.get('mk_kayit'))location.hash='bulten';else{pop.hidden=false;document.body.style.overflow='hidden'}}));
-// show automatically once a week at most: after 15 s, or when the visitor has scrolled half the page
-// ?hediye in the link (e.g. from the YouTube description) opens the pop-up straight away
-if(new URLSearchParams(location.search).has('hediye')){pop.hidden=false;document.body.style.overflow='hidden'}
-const last=+store.get('mk_pop')||0, due=!store.get('mk_kayit')&&Date.now()-last>7*864e5;
-if(due){let shown=false;const show=()=>{if(shown)return;shown=true;openPop()};
-  setTimeout(show,15000);
-  addEventListener('scroll',function s(){if(scrollY>(document.body.scrollHeight-innerHeight)*.5){removeEventListener('scroll',s);show()}},{passive:true})}
+document.querySelectorAll('[data-hediye]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  if(joined()){location.hash='katil';return}
+  if(scrollY<200&&innerWidth>760){hero.querySelector('input[type=email]').focus();return}   // hero form is already visible
+  pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[type=email]').focus(),60);
+}));
+if(new URLSearchParams(location.search).has('hediye')&&!joined())openPop();
+const due=!joined()&&Date.now()-(+store.get('mk_pop')||0)>7*864e5;
+if(due){
+  setTimeout(()=>{if(scrollY>300)openPop()},25000);
+  document.addEventListener('mouseout',e=>{if(!e.relatedTarget&&e.clientY<8&&scrollY>300)openPop()});
+}
+
+// mobile dock: shows once the hero form has scrolled away
+const dock=document.getElementById('dock');
+new IntersectionObserver(([e])=>dock.classList.toggle('show',!e.isIntersecting&&!joined()),{threshold:0}).observe(hero.querySelector('form'));
+
+function thanks(f,email){
+  store.set('mk_kayit','1');dock.classList.remove('show');
+  f.outerHTML='<div class="done"><b>🎉 Harika, e-kitabınız hazır!</b><p>İndirme bağlantısı e-postanıza da gönderildi.</p><a class="btn btn-coral" href="'+EBOOK+'" target="_blank" download>📚 E-kitabı indir</a>'+
+   '<small>Çocuğunuzun yaşını seçin, size uygun içerikler gönderelim (isteğe bağlı):</small><div class="ages" data-email="'+email.replace(/"/g,'')+'"><button>2–4 yaş</button><button>4–6 yaş</button><button>6–8 yaş</button><button>Birden fazla</button></div></div>';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.done .ages button');if(!b)return;
+  const box=b.parentElement;box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  post({email:box.dataset.email,yas:b.textContent,onay:'evet',guncelle:'1'}).catch(()=>{});
+  box.insertAdjacentHTML('afterend','<small>Teşekkürler! 💛</small>');box.querySelectorAll('button').forEach(x=>x.disabled=true)});
 
 document.querySelectorAll('form.signup').forEach(f=>f.addEventListener('submit',async e=>{
   e.preventDefault();const msg=f.querySelector('.msg'),btn=f.querySelector('button[type=submit]');
-  const d=Object.fromEntries(new FormData(f));
-  if(d._honey)return;
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email||'')){msg.className='msg err';msg.textContent='Lütfen geçerli bir e-posta adresi yazın.';return}
-  if(!d.onay){msg.className='msg err';msg.textContent='Devam etmek için e-posta iznini işaretleyin.';return}
-  btn.disabled=true;msg.className='msg';msg.textContent='Gönderiliyor…';
-  try{
-    const r=await fetch(API,{method:'POST',body:new URLSearchParams({ad:d.ad||'',email:d.email,yas:d.yas||'',onay:'evet',sayfa:location.origin+location.pathname,_honey:d._honey||''})});
-    const j=await r.json().catch(()=>({}));if(!r.ok||!j.ok)throw 0;
-    store.set('mk_kayit','1');
-    f.innerHTML='<div class="done"><b>Teşekkürler, kaydınız alındı!</b><p>E-kitabınız hazır; indirme bağlantısı e-postanıza da gönderildi.</p><a class="btn main" href="'+EBOOK+'" target="_blank" download>E-kitabı indir</a></div>';
-  }catch(err){btn.disabled=false;msg.className='msg err';msg.textContent='Bir sorun oluştu, lütfen biraz sonra tekrar deneyin.'}
+  const email=f.email.value.trim();
+  if(f._honey.value)return;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='msg err';msg.textContent='Lütfen geçerli bir e-posta adresi yazın.';f.email.focus();return}
+  if(!f.onay.checked){msg.className='msg err';msg.textContent='Devam etmek için izin kutusunu işaretleyin.';return}
+  btn.disabled=true;const t=btn.textContent;btn.textContent='Gönderiliyor…';msg.textContent='';
+  try{const j=await post({email,onay:'evet',sayfa:location.origin+location.pathname,_honey:''});if(!j.ok)throw 0;
+    thanks(f,email);if(f.closest('#pop'))store.set('mk_pop',Date.now());
+  }catch(err){btn.disabled=false;btn.textContent=t;msg.className='msg err';msg.textContent='Bir sorun oluştu, lütfen tekrar deneyin.'}
 }));
 </script>
 </body>
