@@ -293,7 +293,7 @@ if(id)v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?re
 
 // ---- newsletter sign-up ----
 const EBOOK=new URL('e-kitap/Luna-nin-Yolculugu-e-kitap.pdf',location.href).href;
-const TO=['lunamacerakutusu','gmail.com'].join('@');   // FormSubmit forwards each sign-up to this inbox
+const TO='6ac85f47f1fc926d7b28872ddc5f763f';   // FormSubmit alias of the Macera Kutusu inbox (keeps the address out of the page)
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const pop=document.getElementById('pop');
 function openPop(){if(store.get('mk_kayit'))return;pop.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>pop.querySelector('input[name=email]').focus(),50)}
