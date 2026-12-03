@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Macera Kutusu · Okuyan, oynayan, hareket eden çocuklar için</title>
+<meta name="description" content="Macera Kutusu: çocuk gelişimini destekleyen resimli kitaplar, hareketli çizgi filmler ve oyunlar. İlk maceramız: Zıpla, Esne, Yürü; Luna’nın Yolculuğu.">
+<meta property="og:title" content="Macera Kutusu">
+<meta property="og:description" content="Her ay yeni bir kitap, yeni bir oyun, yeni bir macera.">
+<meta property="og:image" content="img/paylasim.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&display=swap">
+<style>
+:root{--brown:#4A2A1A;--brown2:#6B4430;--teal:#1F6B5C;--sun:#F2B33D;--coral:#E0614A;--cream:#FFF8EA;--sand:#F6E7C8;--sky:#E4F0F7;--line:rgba(74,42,26,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--brown);font:400 18px/1.6 Literata,Georgia,serif}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;margin:0 0 .5em;font-weight:800}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:22px}
+.eyebrow{font-weight:600;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;font-size:14px;margin-bottom:10px}
+section{padding:76px 0}
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(255,248,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brown);font-weight:800;font-size:22px}
+.brand img{width:44px;height:44px;object-fit:contain}
+nav a{color:var(--brown);text-decoration:none;font-weight:600;font-size:16px;margin-left:24px}
+nav a:hover{color:var(--teal)}
+@media (max-width:760px){nav{display:none}}
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-start;padding:0;background:url(img/kapak.jpg) 62% 70%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,234,.94) 0%,rgba(255,248,234,.82) 38%,rgba(255,248,234,0) 62%)}
+.hero .wrap{position:relative;padding-top:clamp(48px,9vh,96px);width:100%}
+.hero h1{font-size:clamp(40px,6vw,72px);max-width:600px}
+.hero p{font-size:clamp(18px,2vw,21px);max-width:500px;color:var(--brown2)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px}
+.btn.main{background:var(--coral);color:#fff;box-shadow:0 6px 18px rgba(224,97,74,.35)}
+.btn.alt{background:#fff;color:var(--brown);border:2px solid var(--line)}
+.btn:hover{transform:translateY(-1px)}
+@media (max-width:760px){.hero{min-height:auto;padding-bottom:300px;background-position:75% 100%;background-size:auto 420px;background-repeat:no-repeat;background-color:var(--cream)}
+ .hero::before{background:linear-gradient(180deg,var(--cream) 55%,rgba(255,248,234,0) 75%)}}
+/* box contents */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px}
+@media (max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.grid4{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 22px}
+.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
+.card p{margin:0;font-size:16px;color:var(--brown2)}
+.lead{font-size:20px;max-width:700px;color:var(--brown2)}
+/* luna */
+.luna{background:var(--sky)}
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.video{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(74,42,26,.18);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .soon{position:absolute;inset:0;background:url(img/paylasim.jpg) center/cover}
+.video .soon span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(74,42,26,.82);color:#fff;font-weight:800;padding:12px 22px;border-radius:999px;font-size:17px;white-space:nowrap}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.facts li{background:#fff;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+/* moves */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+@media (max-width:860px){.grid3{grid-template-columns:1fr}}
+.move{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.move img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.move div{padding:18px 20px 22px}
+.move p{margin:0;font-size:16px;color:var(--brown2)}
+/* ages */
+.ages{background:var(--sand)}
+.age{background:var(--cream);border-radius:22px;padding:26px;border:1px solid var(--line)}
+.age .n{font-size:36px;font-weight:800;color:var(--coral);line-height:1}
+.age p{margin:.4em 0 0;font-size:16px;color:var(--brown2)}
+/* parents */
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 30px;margin-top:24px;padding:0;list-style:none}
+@media (max-width:620px){.areas{grid-template-columns:1fr}}
+.areas li{padding-left:34px;position:relative}
+.areas li::before{content:"★";position:absolute;left:0;top:-2px;color:var(--sun);font-size:24px}
+.areas b{display:block}
+.areas span{font-size:16px;color:var(--brown2)}
+.color{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
+/* cta */
+.cta{background:var(--teal);color:#fff;text-align:center}
+.cta h2{color:#fff}
+.cta p{max-width:620px;margin:0 auto 26px;opacity:.92}
+.cta .btn.main{background:var(--sun);color:var(--brown);box-shadow:none}
+footer{padding:34px 0;font-size:15px;color:var(--brown2)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
+  <nav><a href="#kutu">Kutuda neler var?</a><a href="#luna">İlk macera</a><a href="#yas">Yaş grupları</a><a href="#ebeveyn">Ebeveynler için</a></nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <div class="eyebrow">Oku · Oyna · Hareket et</div>
+  <h1>Her ay yeni bir kitap, yeni bir oyun, yeni bir macera</h1>
+  <p>Macera Kutusu; resimli kitapları, çizgi filmleri ve hareket oyunlarını bir araya getirir. Çocuklar hikâyeyi dinler, sonra kalkıp kahramanla birlikte zıplar, esner, yürür.</p>
+  <div class="btns"><a class="btn main" href="#luna">Luna’nın filmini izle</a><a class="btn alt" href="#kutu">Kutuyu keşfet</a></div>
+ </div>
+</section>
+
+<section id="kutu">
+ <div class="wrap">
+  <div class="eyebrow">Kutuda neler var?</div>
+  <h2>Bir hikâye, dört farklı yoldan</h2>
+  <p class="lead">Her ayın kutusu tek bir hikâye ve tek bir tema etrafında hazırlanır. Çocuk aynı maceraya kitapla, filmle, oyunla ve ailesiyle birlikte tekrar tekrar döner.</p>
+  <div class="grid4">
+   <div class="card"><div class="ic" style="background:#FDE7C2">📖</div><h3>Resimli kitap</h3><p>Suluboya resimlerle hazırlanmış, sesli okumaya uygun basılı hikâye kitabı.</p></div>
+   <div class="card"><div class="ic" style="background:#DCEBF5">🎬</div><h3>Çizgi film</h3><p>Kitabın seslendirmeli, altyazılı hareketli versiyonu. Kitaptaki karekodla açılır.</p></div>
+   <div class="card"><div class="ic" style="background:#FBD9D1">🐸</div><h3>Oyun ve etkinlik</h3><p>Hikâyedeki hareketleri oyuna çeviren kartlar, boyama ve el işi etkinlikleri.</p></div>
+   <div class="card"><div class="ic" style="background:#D7EBE3">🌱</div><h3>Ebeveyn rehberi</h3><p>Bu ay hangi gelişim alanını desteklediğimizi ve evde nasıl pekiştirebileceğinizi anlatan kısa rehber.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="luna" id="luna">
+ <div class="wrap two">
+  <div class="video" id="video" data-youtube="">
+   <div class="soon"><span>Film çok yakında burada</span></div>
+  </div>
+  <div>
+   <div class="eyebrow">İlk macera</div>
+   <h2>Zıpla, Esne, Yürü; Luna’nın Yolculuğu</h2>
+   <p>Luna, dedesinin tavan arasında bulduğu haritadaki macera kutusunu aramaya çıkar. Yol upuzun, taşlı ve çukurludur; Luna sinirlenir, yorulur, vazgeçmek ister. Yolda tanıştığı meraklı mirket Fiko ile birlikte yaşadığı her zorluğun aslında bir maceraya dönüştüğünü keşfeder.</p>
+   <ul class="facts"><li>4–6 yaş</li><li>48 sayfa</li><li>7 dakikalık çizgi film</li><li>Duygu düzenleme</li><li>Kaba motor becerileri</li></ul>
+  </div>
+ </div>
+</section>
+
+<section id="hareket">
+ <div class="wrap">
+  <div class="eyebrow">Hikâyeden oyuna</div>
+  <h2>Dinle, sonra sen de yap!</h2>
+  <p class="lead">Luna’nın hikâyesi, çocukları kitabın başından kaldırıp harekete davet eder. Her durak bir oyun olur.</p>
+  <div class="grid3">
+   <div class="move"><img src="img/sahne07.jpg" alt="Luna ve Fiko kurbağa gibi zıplıyor" loading="lazy"><div><h3>Kurbağa gibi zıpla</h3><p>Su birikintisinin karşısına geçmek için çömel, gerin ve hoop!</p></div></div>
+   <div class="move"><img src="img/sahne09.jpg" alt="Fiko yılan gibi kıvrılıyor" loading="lazy"><div><h3>Yılan gibi kıvrıl</h3><p>Taşların arasından kıvrıla kıvrıla geç; denge ve esneklik bir arada.</p></div></div>
+   <div class="move"><img src="img/sahne11.jpg" alt="Fiko yengeç gibi yürüyor" loading="lazy"><div><h3>Yengeç gibi yürü</h3><p>Dar köprüden yan yan yürüyerek geç; koordinasyon ve sabır.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="ages" id="yas">
+ <div class="wrap">
+  <div class="eyebrow">Yaş grupları</div>
+  <h2>Her yaşa kendi macerası</h2>
+  <p class="lead">Ayın teması bütün yaş gruplarında ortaktır; anlatım ve oyunlar çocuğun gelişim dönemine göre değişir. Kardeşler aynı hikâyeyi birlikte yaşayabilir.</p>
+  <div class="grid3">
+   <div class="age"><div class="n">2–4 yaş</div><p>Az metin, büyük resimler, taklit ve hareket oyunları. Dinleme ve kelime dağarcığı.</p></div>
+   <div class="age"><div class="n">4–6 yaş</div><p>Duyguların anlatıldığı hikâyeler, hareket ve denge oyunları, boyama etkinlikleri.</p></div>
+   <div class="age"><div class="n">6–8 yaş</div><p>Daha uzun hikâyeler, problem çözme görevleri, okuma ve yazmaya yönelik etkinlikler.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="ebeveyn">
+ <div class="wrap two">
+  <div>
+   <div class="eyebrow">Ebeveynler için</div>
+   <h2>Ekran değil, birlikte geçen zaman</h2>
+   <p>Çizgi film, hikâyeye giden kapılardan sadece biri. Asıl amaç; kitabı birlikte okumak, hareketleri birlikte yapmak ve çocuğun yaşadığı duyguları konuşabilmek.</p>
+   <ul class="areas">
+    <li><b>Kaba motor becerileri</b><span>Zıplama, denge, koordinasyon</span></li>
+    <li><b>Duygu düzenleme</b><span>Öfke, sabırsızlık ve hayal kırıklığıyla baş etme</span></li>
+    <li><b>Problem çözme</b><span>Engelleri yaratıcı yollarla aşma</span></li>
+    <li><b>Dil ve okuma</b><span>Sesli okuma, anlatma, yeni kelimeler</span></li>
+   </ul>
+  </div>
+  <div class="color"><img src="img/boyama1.jpg" alt="Luna boyama sayfası" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="cta" id="haber">
+ <div class="wrap">
+  <h2>Macera Kutusu çok yakında kapınızda</h2>
+  <p>Aylık kutularımız hazırlanıyor. Yeni hikâyelerden ve kutunun çıkışından ilk siz haberdar olmak için YouTube kanalımıza abone olun.</p>
+  <a class="btn main" id="yt" href="#luna">YouTube kanalımız</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#"><img src="img/ikon.png" alt="">Macera Kutusu</a>
+  <div>© 2026 Macera Kutusu · Tüm hakları saklıdır.</div>
+ </div>
+</footer>
+
+<script>
+// Fill in the YouTube video id on #video (data-youtube) to replace the placeholder with the player.
+const v=document.getElementById('video'),id=v.dataset.youtube;
+if(id)v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" title="Luna’nın Yolculuğu" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>';
+</script>
+</body>
+</html>
